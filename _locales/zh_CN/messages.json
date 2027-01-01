@@ -1,0 +1,116 @@
+{
+  "extDescription": {
+    "message": "简洁的鼠标手势。全本地运行，无遥测，无上报，不联网。"
+  },
+  "tagline": {
+    "message": "简洁的鼠标手势。全本地，无遥测，无上报。"
+  },
+  "tipDraw": {
+    "message": "按住右键画线即可，画到一半按 Esc 取消。"
+  },
+  "tipMenu": {
+    "message": "想打开原来的右键菜单，快速连按两次右键。"
+  },
+  "tipRefresh": {
+    "message": "刚装好时，已经打开的网页要刷新一次才生效。"
+  },
+  "gesturesTitle": {
+    "message": "手势"
+  },
+  "gesturesHint": {
+    "message": "点右边的箭头，可以画一个新手势。"
+  },
+  "displayTitle": {
+    "message": "显示"
+  },
+  "showTrail": {
+    "message": "显示轨迹"
+  },
+  "trailColor": {
+    "message": "轨迹颜色"
+  },
+  "showLabel": {
+    "message": "显示动作名称"
+  },
+  "sitesTitle": {
+    "message": "停用的网站"
+  },
+  "sitesHint": {
+    "message": "每行一个，包含它的子域名。"
+  },
+  "reset": {
+    "message": "恢复默认设置"
+  },
+  "resetConfirm": {
+    "message": "恢复全部默认设置？停用的网站也会清空。"
+  },
+  "saved": {
+    "message": "已保存"
+  },
+  "invalidSite": {
+    "message": "不是有效的网址：$1"
+  },
+  "unset": {
+    "message": "未设置"
+  },
+  "drawHere": {
+    "message": "按住鼠标在这里画"
+  },
+  "conflict": {
+    "message": "“$1”正在用这个手势，保存后它会变成未设置。"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "clear": {
+    "message": "不使用手势"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "noGesture": {
+    "message": "无此手势"
+  },
+  "back": {
+    "message": "后退"
+  },
+  "forward": {
+    "message": "前进"
+  },
+  "scrollUp": {
+    "message": "向上滚动"
+  },
+  "scrollDown": {
+    "message": "向下滚动"
+  },
+  "scrollTop": {
+    "message": "滚到顶部"
+  },
+  "scrollBottom": {
+    "message": "滚到底部"
+  },
+  "closeTab": {
+    "message": "关闭标签页"
+  },
+  "reopenTab": {
+    "message": "恢复关闭的标签页"
+  },
+  "leftTab": {
+    "message": "左边的标签页"
+  },
+  "rightTab": {
+    "message": "右边的标签页"
+  },
+  "reload": {
+    "message": "刷新"
+  },
+  "hardReload": {
+    "message": "强制刷新（忽略缓存）"
+  },
+  "newWindow": {
+    "message": "新窗口"
+  },
+  "closeWindow": {
+    "message": "关闭窗口"
+  }
+}

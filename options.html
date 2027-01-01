@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>safeMouse</title>
+    <link rel="icon" href="icons/32.png" />
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <header>
+      <img src="icons/128.png" alt="" width="48" height="48" />
+      <div>
+        <h1>safeMouse</h1>
+        <p data-i18n="tagline"></p>
+      </div>
+      <span id="status" role="status"></span>
+    </header>
+
+    <ul class="tips">
+      <li data-i18n="tipDraw"></li>
+      <li data-i18n="tipMenu" id="tip-menu" hidden></li>
+      <li data-i18n="tipRefresh"></li>
+    </ul>
+
+    <section>
+      <h2 data-i18n="gesturesTitle"></h2>
+      <p class="hint" data-i18n="gesturesHint"></p>
+      <div id="gestures"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="displayTitle"></h2>
+      <label class="row"><span data-i18n="showTrail"></span><input type="checkbox" id="showTrail" /></label>
+      <label class="row"><span data-i18n="trailColor"></span><input type="color" id="color" /></label>
+      <label class="row"><span data-i18n="showLabel"></span><input type="checkbox" id="showLabel" /></label>
+    </section>
+
+    <section>
+      <h2><label for="disabledSites" data-i18n="sitesTitle"></label></h2>
+      <p class="hint" data-i18n="sitesHint"></p>
+      <textarea id="disabledSites" rows="3" spellcheck="false" placeholder="example.com"></textarea>
+    </section>
+
+    <button id="reset" data-i18n="reset"></button>
+
+    <dialog id="recorder" aria-labelledby="recorder-title">
+      <h2 id="recorder-title"></h2>
+      <div id="pad">
+        <canvas></canvas>
+        <span id="pad-text"></span>
+      </div>
+      <p id="conflict" role="status"></p>
+      <div class="buttons">
+        <button id="clear" data-i18n="clear"></button>
+        <button id="cancel" data-i18n="cancel"></button>
+        <button id="save" class="primary" data-i18n="save"></button>
+      </div>
+    </dialog>
+
+    <script src="shared.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

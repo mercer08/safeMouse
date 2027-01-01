@@ -1,0 +1,116 @@
+{
+  "extDescription": {
+    "message": "シンプルなマウスジェスチャー。すべて端末内で動作し、テレメトリ、データ収集、通信は一切ありません。"
+  },
+  "tagline": {
+    "message": "シンプルなマウスジェスチャー。テレメトリなし、データは端末の外に出ません。"
+  },
+  "tipDraw": {
+    "message": "右ボタンを押したまま線を描きます。Esc で取り消せます。"
+  },
+  "tipMenu": {
+    "message": "通常の右クリックメニューを開くには、右ボタンを素早く 2 回クリックします。"
+  },
+  "tipRefresh": {
+    "message": "インストール直後は、すでに開いているページを再読み込みしてください。"
+  },
+  "gesturesTitle": {
+    "message": "ジェスチャー"
+  },
+  "gesturesHint": {
+    "message": "矢印をクリックすると、新しいジェスチャーを描けます。"
+  },
+  "displayTitle": {
+    "message": "表示"
+  },
+  "showTrail": {
+    "message": "軌跡を表示"
+  },
+  "trailColor": {
+    "message": "軌跡の色"
+  },
+  "showLabel": {
+    "message": "操作名を表示"
+  },
+  "sitesTitle": {
+    "message": "無効にするサイト"
+  },
+  "sitesHint": {
+    "message": "1 行に 1 件。サブドメインも含まれます。"
+  },
+  "reset": {
+    "message": "初期設定に戻す"
+  },
+  "resetConfirm": {
+    "message": "すべての設定を初期状態に戻しますか？無効にしたサイトも消去されます。"
+  },
+  "saved": {
+    "message": "保存しました"
+  },
+  "invalidSite": {
+    "message": "有効なサイトではありません: $1"
+  },
+  "unset": {
+    "message": "未設定"
+  },
+  "drawHere": {
+    "message": "ボタンを押したままここに描いてください"
+  },
+  "conflict": {
+    "message": "「$1」で使用中です。保存すると、そちらは未設定になります。"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "clear": {
+    "message": "ジェスチャーを解除"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "noGesture": {
+    "message": "該当するジェスチャーなし"
+  },
+  "back": {
+    "message": "戻る"
+  },
+  "forward": {
+    "message": "進む"
+  },
+  "scrollUp": {
+    "message": "上にスクロール"
+  },
+  "scrollDown": {
+    "message": "下にスクロール"
+  },
+  "scrollTop": {
+    "message": "一番上へ"
+  },
+  "scrollBottom": {
+    "message": "一番下へ"
+  },
+  "closeTab": {
+    "message": "タブを閉じる"
+  },
+  "reopenTab": {
+    "message": "閉じたタブを開く"
+  },
+  "leftTab": {
+    "message": "左のタブ"
+  },
+  "rightTab": {
+    "message": "右のタブ"
+  },
+  "reload": {
+    "message": "再読み込み"
+  },
+  "hardReload": {
+    "message": "キャッシュを無視して再読み込み"
+  },
+  "newWindow": {
+    "message": "新しいウィンドウ"
+  },
+  "closeWindow": {
+    "message": "ウィンドウを閉じる"
+  }
+}

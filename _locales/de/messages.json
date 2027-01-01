@@ -1,0 +1,116 @@
+{
+  "extDescription": {
+    "message": "Einfache Mausgesten. Läuft vollständig auf deinem Gerät: keine Telemetrie, keine Datenerfassung, keine Netzwerkanfragen."
+  },
+  "tagline": {
+    "message": "Einfache Mausgesten. Keine Telemetrie, nichts verlässt dein Gerät."
+  },
+  "tipDraw": {
+    "message": "Rechte Maustaste gedrückt halten und zeichnen. Mit Esc abbrechen."
+  },
+  "tipMenu": {
+    "message": "Für das normale Kontextmenü zweimal schnell rechtsklicken."
+  },
+  "tipRefresh": {
+    "message": "Gerade installiert? Lade bereits geöffnete Seiten neu."
+  },
+  "gesturesTitle": {
+    "message": "Gesten"
+  },
+  "gesturesHint": {
+    "message": "Klicke auf eine Geste, um eine neue zu zeichnen."
+  },
+  "displayTitle": {
+    "message": "Anzeige"
+  },
+  "showTrail": {
+    "message": "Spur anzeigen"
+  },
+  "trailColor": {
+    "message": "Farbe der Spur"
+  },
+  "showLabel": {
+    "message": "Name der Aktion anzeigen"
+  },
+  "sitesTitle": {
+    "message": "Deaktivierte Websites"
+  },
+  "sitesHint": {
+    "message": "Eine pro Zeile. Subdomains sind eingeschlossen."
+  },
+  "reset": {
+    "message": "Auf Standard zurücksetzen"
+  },
+  "resetConfirm": {
+    "message": "Alle Einstellungen zurücksetzen, auch die deaktivierten Websites?"
+  },
+  "saved": {
+    "message": "Gespeichert"
+  },
+  "invalidSite": {
+    "message": "Keine gültige Website: $1"
+  },
+  "unset": {
+    "message": "Nicht festgelegt"
+  },
+  "drawHere": {
+    "message": "Hier mit gedrückter Maustaste zeichnen"
+  },
+  "conflict": {
+    "message": "Wird von „$1“ verwendet. Beim Speichern wird die Geste dort entfernt."
+  },
+  "save": {
+    "message": "Speichern"
+  },
+  "clear": {
+    "message": "Geste entfernen"
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "noGesture": {
+    "message": "Unbekannte Geste"
+  },
+  "back": {
+    "message": "Zurück"
+  },
+  "forward": {
+    "message": "Vorwärts"
+  },
+  "scrollUp": {
+    "message": "Nach oben scrollen"
+  },
+  "scrollDown": {
+    "message": "Nach unten scrollen"
+  },
+  "scrollTop": {
+    "message": "Zum Seitenanfang"
+  },
+  "scrollBottom": {
+    "message": "Zum Seitenende"
+  },
+  "closeTab": {
+    "message": "Tab schließen"
+  },
+  "reopenTab": {
+    "message": "Geschlossenen Tab öffnen"
+  },
+  "leftTab": {
+    "message": "Linker Tab"
+  },
+  "rightTab": {
+    "message": "Rechter Tab"
+  },
+  "reload": {
+    "message": "Neu laden"
+  },
+  "hardReload": {
+    "message": "Ohne Cache neu laden"
+  },
+  "newWindow": {
+    "message": "Neues Fenster"
+  },
+  "closeWindow": {
+    "message": "Fenster schließen"
+  }
+}

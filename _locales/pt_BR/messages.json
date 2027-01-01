@@ -1,0 +1,116 @@
+{
+  "extDescription": {
+    "message": "Gestos de mouse simples. Tudo funciona no seu dispositivo: sem telemetria, sem coleta de dados e sem conexões de rede."
+  },
+  "tagline": {
+    "message": "Gestos de mouse simples. Sem telemetria: nada sai do seu dispositivo."
+  },
+  "tipDraw": {
+    "message": "Mantenha o botão direito pressionado e desenhe. Pressione Esc para cancelar."
+  },
+  "tipMenu": {
+    "message": "Para abrir o menu de contexto normal, clique duas vezes rapidamente com o botão direito."
+  },
+  "tipRefresh": {
+    "message": "Acabou de instalar? Recarregue as páginas que já estavam abertas."
+  },
+  "gesturesTitle": {
+    "message": "Gestos"
+  },
+  "gesturesHint": {
+    "message": "Clique em um gesto para desenhar outro."
+  },
+  "displayTitle": {
+    "message": "Exibição"
+  },
+  "showTrail": {
+    "message": "Mostrar o traço"
+  },
+  "trailColor": {
+    "message": "Cor do traço"
+  },
+  "showLabel": {
+    "message": "Mostrar o nome da ação"
+  },
+  "sitesTitle": {
+    "message": "Sites desativados"
+  },
+  "sitesHint": {
+    "message": "Um por linha. Inclui os subdomínios."
+  },
+  "reset": {
+    "message": "Restaurar padrões"
+  },
+  "resetConfirm": {
+    "message": "Restaurar todas as configurações, incluindo os sites desativados?"
+  },
+  "saved": {
+    "message": "Salvo"
+  },
+  "invalidSite": {
+    "message": "Não é um site válido: $1"
+  },
+  "unset": {
+    "message": "Não definido"
+  },
+  "drawHere": {
+    "message": "Desenhe aqui com o botão do mouse pressionado"
+  },
+  "conflict": {
+    "message": "Em uso por “$1”. Ao salvar, essa ação ficará sem gesto."
+  },
+  "save": {
+    "message": "Salvar"
+  },
+  "clear": {
+    "message": "Remover gesto"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "noGesture": {
+    "message": "Gesto não definido"
+  },
+  "back": {
+    "message": "Voltar"
+  },
+  "forward": {
+    "message": "Avançar"
+  },
+  "scrollUp": {
+    "message": "Rolar para cima"
+  },
+  "scrollDown": {
+    "message": "Rolar para baixo"
+  },
+  "scrollTop": {
+    "message": "Ir para o topo"
+  },
+  "scrollBottom": {
+    "message": "Ir para o fim"
+  },
+  "closeTab": {
+    "message": "Fechar guia"
+  },
+  "reopenTab": {
+    "message": "Reabrir guia fechada"
+  },
+  "leftTab": {
+    "message": "Guia à esquerda"
+  },
+  "rightTab": {
+    "message": "Guia à direita"
+  },
+  "reload": {
+    "message": "Recarregar"
+  },
+  "hardReload": {
+    "message": "Recarregar sem cache"
+  },
+  "newWindow": {
+    "message": "Nova janela"
+  },
+  "closeWindow": {
+    "message": "Fechar janela"
+  }
+}

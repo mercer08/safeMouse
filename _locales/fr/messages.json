@@ -1,0 +1,116 @@
+{
+  "extDescription": {
+    "message": "Gestes de souris simples. Tout fonctionne sur votre appareil : sans télémétrie, sans collecte de données, sans requête réseau."
+  },
+  "tagline": {
+    "message": "Gestes de souris simples. Sans télémétrie : rien ne quitte votre appareil."
+  },
+  "tipDraw": {
+    "message": "Maintenez le bouton droit enfoncé et dessinez. Appuyez sur Échap pour annuler."
+  },
+  "tipMenu": {
+    "message": "Pour ouvrir le menu contextuel habituel, faites deux clics droits rapides."
+  },
+  "tipRefresh": {
+    "message": "Vous venez de l’installer ? Actualisez les pages déjà ouvertes."
+  },
+  "gesturesTitle": {
+    "message": "Gestes"
+  },
+  "gesturesHint": {
+    "message": "Cliquez sur un geste pour en dessiner un nouveau."
+  },
+  "displayTitle": {
+    "message": "Affichage"
+  },
+  "showTrail": {
+    "message": "Afficher le tracé"
+  },
+  "trailColor": {
+    "message": "Couleur du tracé"
+  },
+  "showLabel": {
+    "message": "Afficher le nom de l’action"
+  },
+  "sitesTitle": {
+    "message": "Sites désactivés"
+  },
+  "sitesHint": {
+    "message": "Un par ligne. Les sous-domaines sont inclus."
+  },
+  "reset": {
+    "message": "Rétablir les valeurs par défaut"
+  },
+  "resetConfirm": {
+    "message": "Réinitialiser tous les paramètres, y compris les sites désactivés ?"
+  },
+  "saved": {
+    "message": "Enregistré"
+  },
+  "invalidSite": {
+    "message": "Site non valide : $1"
+  },
+  "unset": {
+    "message": "Non défini"
+  },
+  "drawHere": {
+    "message": "Dessinez ici en maintenant le bouton de la souris"
+  },
+  "conflict": {
+    "message": "Utilisé par « $1 ». Si vous enregistrez, cette action n’aura plus de geste."
+  },
+  "save": {
+    "message": "Enregistrer"
+  },
+  "clear": {
+    "message": "Supprimer le geste"
+  },
+  "cancel": {
+    "message": "Annuler"
+  },
+  "noGesture": {
+    "message": "Geste inconnu"
+  },
+  "back": {
+    "message": "Page précédente"
+  },
+  "forward": {
+    "message": "Page suivante"
+  },
+  "scrollUp": {
+    "message": "Défiler vers le haut"
+  },
+  "scrollDown": {
+    "message": "Défiler vers le bas"
+  },
+  "scrollTop": {
+    "message": "Aller en haut"
+  },
+  "scrollBottom": {
+    "message": "Aller en bas"
+  },
+  "closeTab": {
+    "message": "Fermer l’onglet"
+  },
+  "reopenTab": {
+    "message": "Rouvrir l’onglet fermé"
+  },
+  "leftTab": {
+    "message": "Onglet de gauche"
+  },
+  "rightTab": {
+    "message": "Onglet de droite"
+  },
+  "reload": {
+    "message": "Actualiser"
+  },
+  "hardReload": {
+    "message": "Actualiser sans le cache"
+  },
+  "newWindow": {
+    "message": "Nouvelle fenêtre"
+  },
+  "closeWindow": {
+    "message": "Fermer la fenêtre"
+  }
+}

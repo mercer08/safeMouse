@@ -1,0 +1,116 @@
+{
+  "extDescription": {
+    "message": "簡潔的滑鼠手勢。完全在本機執行，無遙測，不收集資料，不連網。"
+  },
+  "tagline": {
+    "message": "簡潔的滑鼠手勢。完全在本機執行，無遙測，不回傳任何資料。"
+  },
+  "tipDraw": {
+    "message": "按住滑鼠右鍵畫線即可，畫到一半按 Esc 取消。"
+  },
+  "tipMenu": {
+    "message": "想開啟原本的右鍵選單，請快速連按兩次右鍵。"
+  },
+  "tipRefresh": {
+    "message": "剛安裝好時，已經開啟的網頁要重新整理一次才會生效。"
+  },
+  "gesturesTitle": {
+    "message": "手勢"
+  },
+  "gesturesHint": {
+    "message": "點右邊的箭頭，可以畫一個新手勢。"
+  },
+  "displayTitle": {
+    "message": "顯示"
+  },
+  "showTrail": {
+    "message": "顯示軌跡"
+  },
+  "trailColor": {
+    "message": "軌跡顏色"
+  },
+  "showLabel": {
+    "message": "顯示動作名稱"
+  },
+  "sitesTitle": {
+    "message": "停用的網站"
+  },
+  "sitesHint": {
+    "message": "每行一個，包含其子網域。"
+  },
+  "reset": {
+    "message": "恢復預設設定"
+  },
+  "resetConfirm": {
+    "message": "恢復所有預設設定？停用的網站也會清空。"
+  },
+  "saved": {
+    "message": "已儲存"
+  },
+  "invalidSite": {
+    "message": "不是有效的網址：$1"
+  },
+  "unset": {
+    "message": "未設定"
+  },
+  "drawHere": {
+    "message": "按住滑鼠在這裡畫"
+  },
+  "conflict": {
+    "message": "「$1」正在使用這個手勢，儲存後它會變成未設定。"
+  },
+  "save": {
+    "message": "儲存"
+  },
+  "clear": {
+    "message": "不使用手勢"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "noGesture": {
+    "message": "沒有這個手勢"
+  },
+  "back": {
+    "message": "上一頁"
+  },
+  "forward": {
+    "message": "下一頁"
+  },
+  "scrollUp": {
+    "message": "向上捲動"
+  },
+  "scrollDown": {
+    "message": "向下捲動"
+  },
+  "scrollTop": {
+    "message": "捲到頂端"
+  },
+  "scrollBottom": {
+    "message": "捲到底部"
+  },
+  "closeTab": {
+    "message": "關閉分頁"
+  },
+  "reopenTab": {
+    "message": "重新開啟關閉的分頁"
+  },
+  "leftTab": {
+    "message": "左邊的分頁"
+  },
+  "rightTab": {
+    "message": "右邊的分頁"
+  },
+  "reload": {
+    "message": "重新整理"
+  },
+  "hardReload": {
+    "message": "強制重新整理（忽略快取）"
+  },
+  "newWindow": {
+    "message": "新視窗"
+  },
+  "closeWindow": {
+    "message": "關閉視窗"
+  }
+}

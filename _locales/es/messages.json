@@ -1,0 +1,116 @@
+{
+  "extDescription": {
+    "message": "Gestos de ratón sencillos. Todo funciona en tu dispositivo: sin telemetría, sin recopilar datos y sin conexiones de red."
+  },
+  "tagline": {
+    "message": "Gestos de ratón sencillos. Sin telemetría: nada sale de tu dispositivo."
+  },
+  "tipDraw": {
+    "message": "Mantén pulsado el botón derecho y dibuja. Pulsa Esc para cancelar."
+  },
+  "tipMenu": {
+    "message": "Para abrir el menú contextual normal, haz doble clic rápido con el botón derecho."
+  },
+  "tipRefresh": {
+    "message": "¿Acabas de instalarla? Recarga las páginas que ya estaban abiertas."
+  },
+  "gesturesTitle": {
+    "message": "Gestos"
+  },
+  "gesturesHint": {
+    "message": "Haz clic en un gesto para dibujar otro."
+  },
+  "displayTitle": {
+    "message": "Visualización"
+  },
+  "showTrail": {
+    "message": "Mostrar el trazo"
+  },
+  "trailColor": {
+    "message": "Color del trazo"
+  },
+  "showLabel": {
+    "message": "Mostrar el nombre de la acción"
+  },
+  "sitesTitle": {
+    "message": "Sitios desactivados"
+  },
+  "sitesHint": {
+    "message": "Uno por línea. Incluye los subdominios."
+  },
+  "reset": {
+    "message": "Restablecer valores predeterminados"
+  },
+  "resetConfirm": {
+    "message": "¿Restablecer toda la configuración, incluidos los sitios desactivados?"
+  },
+  "saved": {
+    "message": "Guardado"
+  },
+  "invalidSite": {
+    "message": "No es un sitio válido: $1"
+  },
+  "unset": {
+    "message": "Sin asignar"
+  },
+  "drawHere": {
+    "message": "Dibuja aquí con el botón del ratón pulsado"
+  },
+  "conflict": {
+    "message": "Lo usa «$1». Si guardas, esa acción quedará sin gesto."
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "clear": {
+    "message": "Quitar gesto"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "noGesture": {
+    "message": "Gesto no asignado"
+  },
+  "back": {
+    "message": "Atrás"
+  },
+  "forward": {
+    "message": "Adelante"
+  },
+  "scrollUp": {
+    "message": "Desplazar hacia arriba"
+  },
+  "scrollDown": {
+    "message": "Desplazar hacia abajo"
+  },
+  "scrollTop": {
+    "message": "Ir al principio"
+  },
+  "scrollBottom": {
+    "message": "Ir al final"
+  },
+  "closeTab": {
+    "message": "Cerrar pestaña"
+  },
+  "reopenTab": {
+    "message": "Reabrir pestaña cerrada"
+  },
+  "leftTab": {
+    "message": "Pestaña izquierda"
+  },
+  "rightTab": {
+    "message": "Pestaña derecha"
+  },
+  "reload": {
+    "message": "Recargar"
+  },
+  "hardReload": {
+    "message": "Recargar sin caché"
+  },
+  "newWindow": {
+    "message": "Nueva ventana"
+  },
+  "closeWindow": {
+    "message": "Cerrar ventana"
+  }
+}

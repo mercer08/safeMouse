@@ -1,0 +1,116 @@
+{
+  "extDescription": {
+    "message": "Simple mouse gestures. Runs entirely on your device: no telemetry, no data collection, no network requests."
+  },
+  "tagline": {
+    "message": "Simple mouse gestures. No telemetry, nothing leaves your device."
+  },
+  "tipDraw": {
+    "message": "Hold the right mouse button and draw. Press Esc to cancel."
+  },
+  "tipMenu": {
+    "message": "To open the normal right-click menu, right-click twice quickly."
+  },
+  "tipRefresh": {
+    "message": "Just installed? Refresh pages that were already open."
+  },
+  "gesturesTitle": {
+    "message": "Gestures"
+  },
+  "gesturesHint": {
+    "message": "Click a gesture to draw a new one."
+  },
+  "displayTitle": {
+    "message": "Display"
+  },
+  "showTrail": {
+    "message": "Show trail"
+  },
+  "trailColor": {
+    "message": "Trail color"
+  },
+  "showLabel": {
+    "message": "Show action name"
+  },
+  "sitesTitle": {
+    "message": "Disabled sites"
+  },
+  "sitesHint": {
+    "message": "One per line. Subdomains are included."
+  },
+  "reset": {
+    "message": "Reset to defaults"
+  },
+  "resetConfirm": {
+    "message": "Reset all settings, including disabled sites?"
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "invalidSite": {
+    "message": "Not a valid site: $1"
+  },
+  "unset": {
+    "message": "Not set"
+  },
+  "drawHere": {
+    "message": "Draw here with the mouse button held down"
+  },
+  "conflict": {
+    "message": "Used by “$1”. Saving will remove it there."
+  },
+  "save": {
+    "message": "Save"
+  },
+  "clear": {
+    "message": "Remove gesture"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "noGesture": {
+    "message": "No such gesture"
+  },
+  "back": {
+    "message": "Back"
+  },
+  "forward": {
+    "message": "Forward"
+  },
+  "scrollUp": {
+    "message": "Scroll up"
+  },
+  "scrollDown": {
+    "message": "Scroll down"
+  },
+  "scrollTop": {
+    "message": "Scroll to top"
+  },
+  "scrollBottom": {
+    "message": "Scroll to bottom"
+  },
+  "closeTab": {
+    "message": "Close tab"
+  },
+  "reopenTab": {
+    "message": "Reopen closed tab"
+  },
+  "leftTab": {
+    "message": "Previous tab"
+  },
+  "rightTab": {
+    "message": "Next tab"
+  },
+  "reload": {
+    "message": "Reload"
+  },
+  "hardReload": {
+    "message": "Reload without cache"
+  },
+  "newWindow": {
+    "message": "New window"
+  },
+  "closeWindow": {
+    "message": "Close window"
+  }
+}
