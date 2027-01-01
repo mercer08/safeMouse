@@ -1,5 +1,6 @@
 (() => {
   const DOUBLE_CLICK_MS = 500; // 两次右键间隔小于它时弹出右键菜单
+  const RELEASE_TIMEOUT_MS = 150; // 按键已松开却收不到松开事件时，多久后按已画的部分执行
 
   const SCROLL = {
     scrollUp: (el) => el.scrollBy({ top: -el.clientHeight * 0.85, behavior: "smooth" }),
@@ -12,6 +13,7 @@
   let siteDisabled = false;
   let gesture = null; // 正在画的手势
   let blockMenu = false; // 是否拦下一次 contextmenu
+  let releaseTimer;
   let lastClick = null; // 上一次没有移动的右键单击
 
   // 内嵌页面按最外层网站判断是否停用。
@@ -49,7 +51,8 @@
       el.style.cssText = css;
       return el;
     };
-    const host = make("div", "all:initial;position:fixed;inset:0;z-index:2147483647;pointer-events:none");
+    // 这一层要能接住鼠标，否则松手后排队中的事件会被网页里的 iframe 拿走。
+    const host = make("div", "all:initial;position:fixed;inset:0;z-index:2147483647");
     const shadow = host.attachShadow({ mode: "closed" });
     const overlay = { host };
     if (settings.showTrail) {
@@ -71,7 +74,7 @@
 
   function track(e) {
     extendStroke(gesture, e.clientX, e.clientY);
-    if (!gesture.path || !(settings.showTrail || settings.showLabel)) return;
+    if (!gesture.path) return;
 
     gesture.overlay ??= createOverlay();
     const { pen, label } = gesture.overlay;
@@ -84,14 +87,26 @@
 
   function move(e) {
     if (!e.isTrusted) return;
-    if (e.buttons === 2) movePoints(e).forEach(track);
-    else finish(); // 画到一半按了别的键就取消
+    if (e.buttons & ~2) return finish(); // 画到一半按了别的键就取消
+    movePoints(e).forEach(track);
+    // macOS 上 buttons 是 Chrome 处理事件时的按键状态。快速松手时，排队中的移动会显示没有按键，
+    // 但它们仍是手势的一部分，要继续记录并等 pointerup。
+    clearTimeout(releaseTimer);
+    if (e.buttons === 0) releaseTimer = setTimeout(complete, RELEASE_TIMEOUT_MS);
   }
 
   function finish() {
+    clearTimeout(releaseTimer);
     removeEventListener("pointermove", move, true);
     gesture?.overlay?.host.remove();
     gesture = null;
+  }
+
+  function complete() {
+    const { path, startEl } = gesture;
+    finish();
+    const action = path && findAction(settings.gestures, path);
+    if (action) run(action, startEl);
   }
 
   function run(action, startEl) {
@@ -134,12 +149,10 @@
       // 画到一半扩展被更新或移除：旧脚本已失效，只收尾。
       if (!chrome.runtime?.id) return finish();
       track(e);
-      const { path, startEl } = gesture;
-      finish();
-      if (path) {
-        const action = findAction(settings.gestures, path);
-        if (action) run(action, startEl);
+      if (gesture.path) {
+        complete();
       } else {
+        finish();
         // macOS 的菜单事件在按下时就来了，已被拦掉；Windows 在松开后才来，这里放行。
         blockMenu = false;
         lastClick = { time: e.timeStamp, x: e.clientX, y: e.clientY };
@@ -159,6 +172,20 @@
     true,
   );
 
+  // Chrome 发现没有按键就会解除锁定，之后的事件可能到不了这个页面（比如从 iframe 里画到外面）。
+  // 先等后续的移动，等不到就用这里的位置收尾。
+  addEventListener(
+    "lostpointercapture",
+    (e) => {
+      if (!gesture || e.buttons !== 0) return;
+      clearTimeout(releaseTimer);
+      releaseTimer = setTimeout(() => {
+        track(e);
+        complete();
+      }, RELEASE_TIMEOUT_MS);
+    },
+    true,
+  );
   addEventListener("pointercancel", finish, true);
   addEventListener("keydown", (e) => e.key === "Escape" && finish(), true);
   addEventListener("blur", (e) => e.target === window && finish());

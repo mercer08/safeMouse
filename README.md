@@ -57,3 +57,7 @@ Run `./package.sh` to build the zip for the Chrome Web Store.
 **右键菜单：** 在 Mac 和 Linux 上快速连按两次右键；Mac 上也可以按住 Ctrl 单击。
 
 从源码安装：打开 `chrome://extensions`，开启开发者模式，点“加载已解压的扩展程序”，选这个文件夹。
+
+## License
+
+[MIT](LICENSE)
