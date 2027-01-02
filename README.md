@@ -43,10 +43,13 @@ To update, replace the files in that folder with the new version, click the refr
 
 On macOS and Linux, right-click twice quickly to open the normal menu. On macOS you can also hold Ctrl and click. These systems open the menu as soon as the button goes down, so safeMouse has to hold back the first click. On Windows, a single right-click works as usual.
 
+Prefer a single right-click on macOS or Linux? Turn on **Only draw while holding Option** (Alt on Linux) in the settings. Gestures then need Option or Alt plus the right button, and a plain right-click opens the menu right away.
+
 ### Settings
 
 Click the safeMouse icon in the toolbar. You can:
 
+- choose whether gestures need Option or Alt held down (macOS and Linux)
 - draw a new gesture for any action, or remove it
 - change the trail color, or hide the trail and the action name
 - turn gestures off on chosen sites

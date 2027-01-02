@@ -1,5 +1,5 @@
 (() => {
-  const DOUBLE_CLICK_MS = 500; // 两次右键间隔小于它时弹出右键菜单
+  const DOUBLE_CLICK_MS = 600; // 两次右键间隔小于它时弹出右键菜单
   const RELEASE_TIMEOUT_MS = 150; // 按键已松开却收不到松开事件时，多久后按已画的部分执行
 
   const SCROLL = {
@@ -121,7 +121,7 @@
       if (!e.isTrusted) return;
       finish();
       blockMenu = false;
-      if (e.button !== 2 || e.ctrlKey || e.shiftKey || e.altKey || e.metaKey) return;
+      if (e.button !== 2 || e.ctrlKey || e.shiftKey || e.metaKey || e.altKey !== settings.requireAlt) return;
       // 扩展重载或移除后，旧页面里的脚本失效，恢复原生右键。
       if (siteDisabled || !chrome.runtime?.id) return;
 

@@ -39,7 +39,7 @@ Default gestures:
 In the settings you can draw your own gestures, change the trail color, and turn gestures off on chosen sites.
 
 Good to know:
-• On macOS and Linux, right-click twice quickly to open the normal right-click menu.
+• On macOS and Linux, right-click twice quickly to open the normal right-click menu. If you prefer a single click, set gestures to work only while you hold Option or Alt.
 • After installing, refresh pages that were already open.
 • Chrome does not let extensions run on chrome:// pages or the Chrome Web Store, so gestures don't work there.
 
@@ -72,7 +72,7 @@ safeMouse 只做手势这一件事：
 在设置里可以画自己的手势、改轨迹颜色，也可以在某些网站上停用。
 
 使用提示：
-• 在 Mac 和 Linux 上，快速连按两次右键可以打开原来的右键菜单。
+• 在 Mac 和 Linux 上，快速连按两次右键可以打开原来的右键菜单。想单击就打开，可以设置成按住 Option 或 Alt 才画手势。
 • 刚装好时，已经打开的网页要刷新一次。
 • Chrome 不允许扩展在 chrome:// 页面和应用商店里运行，所以这些页面用不了手势。
 
@@ -90,7 +90,7 @@ Used only for the "Reopen closed tab" gesture, which calls chrome.sessions.resto
 
 **Justification: storage**
 
-Saves the user's settings (gestures, trail options, disabled sites) on the device with chrome.storage.local.
+Saves the user's settings (gestures, whether a key must be held, trail options, disabled sites) on the device with chrome.storage.local.
 
 **Justification: host permissions (content script on all URLs)**
 

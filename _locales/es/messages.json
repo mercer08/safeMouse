@@ -8,11 +8,20 @@
   "tipDraw": {
     "message": "Mantén pulsado el botón derecho y dibuja. Pulsa Esc para cancelar."
   },
+  "tipDrawAlt": {
+    "message": "Mantén pulsados $1 y el botón derecho, y dibuja. Pulsa Esc para cancelar."
+  },
   "tipMenu": {
     "message": "Para abrir el menú contextual normal, haz doble clic rápido con el botón derecho."
   },
   "tipRefresh": {
     "message": "¿Acabas de instalarla? Recarga las páginas que ya estaban abiertas."
+  },
+  "requireAlt": {
+    "message": "Dibujar solo con $1 pulsada"
+  },
+  "requireAltHint": {
+    "message": "Así, un solo clic derecho abre el menú normal."
   },
   "gesturesTitle": {
     "message": "Gestos"

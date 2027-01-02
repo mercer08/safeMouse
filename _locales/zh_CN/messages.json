@@ -8,11 +8,20 @@
   "tipDraw": {
     "message": "按住右键画线即可，画到一半按 Esc 取消。"
   },
+  "tipDrawAlt": {
+    "message": "按住 $1 和右键画线，画到一半按 Esc 取消。"
+  },
   "tipMenu": {
     "message": "想打开原来的右键菜单，快速连按两次右键。"
   },
   "tipRefresh": {
     "message": "刚装好时，已经打开的网页要刷新一次才生效。"
+  },
+  "requireAlt": {
+    "message": "按住 $1 才能画手势"
+  },
+  "requireAltHint": {
+    "message": "开启后，单击右键就能打开原来的菜单。"
   },
   "gesturesTitle": {
     "message": "手势"

@@ -16,6 +16,7 @@ const DEFAULTS = {
     newWindow: "DRU",
     closeWindow: "URD",
   },
+  requireAlt: false, // 按住 Alt（Mac 上是 Option）才能画手势，单击右键直接弹菜单
   color: "#7c3aed",
   showTrail: true,
   showLabel: true,

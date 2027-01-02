@@ -2,9 +2,11 @@ const $ = (id) => document.getElementById(id);
 const t = (key, ...args) => chrome.i18n.getMessage(key, args);
 
 document.documentElement.lang = chrome.i18n.getUILanguage();
-for (const el of document.querySelectorAll("[data-i18n]")) el.textContent = t(el.dataset.i18n);
-// Windows 在松开右键时才弹菜单，不需要连按两次。
-$("tip-menu").hidden = navigator.userAgentData.platform === "Windows";
+const { platform } = navigator.userAgentData;
+const ALT = platform === "macOS" ? "Option" : "Alt";
+for (const el of document.querySelectorAll("[data-i18n]")) el.textContent = t(el.dataset.i18n, ALT);
+// Windows 在松开右键时才弹菜单，单击就能打开，用不到这个选项。
+$("alt-section").hidden = platform === "Windows";
 
 let settings;
 let statusTimer;
@@ -28,6 +30,9 @@ function render() {
     button.textContent = path ? toArrows(path) : t("unset");
     button.classList.toggle("unset", !path);
   }
+  $("tip-draw").textContent = t(settings.requireAlt ? "tipDrawAlt" : "tipDraw", ALT);
+  $("tip-menu").hidden = settings.requireAlt || platform === "Windows";
+  $("requireAlt").checked = settings.requireAlt;
   $("showTrail").checked = settings.showTrail;
   $("showLabel").checked = settings.showLabel;
   $("color").value = settings.color;
@@ -50,7 +55,7 @@ for (const action of Object.keys(DEFAULTS.gestures)) {
   $("gestures").append(row);
 }
 
-for (const id of ["showTrail", "showLabel"]) {
+for (const id of ["requireAlt", "showTrail", "showLabel"]) {
   $(id).addEventListener("change", (e) => save({ [id]: e.target.checked }));
 }
 $("color").addEventListener("change", (e) => save({ color: e.target.value }));

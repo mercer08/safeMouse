@@ -8,11 +8,20 @@
   "tipDraw": {
     "message": "Maintenez le bouton droit enfoncé et dessinez. Appuyez sur Échap pour annuler."
   },
+  "tipDrawAlt": {
+    "message": "Maintenez $1 et le bouton droit enfoncés, puis dessinez. Appuyez sur Échap pour annuler."
+  },
   "tipMenu": {
     "message": "Pour ouvrir le menu contextuel habituel, faites deux clics droits rapides."
   },
   "tipRefresh": {
     "message": "Vous venez de l’installer ? Actualisez les pages déjà ouvertes."
+  },
+  "requireAlt": {
+    "message": "Dessiner uniquement avec $1 enfoncée"
+  },
+  "requireAltHint": {
+    "message": "Un seul clic droit ouvre alors le menu habituel."
   },
   "gesturesTitle": {
     "message": "Gestes"

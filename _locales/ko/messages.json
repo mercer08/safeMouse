@@ -8,11 +8,20 @@
   "tipDraw": {
     "message": "마우스 오른쪽 버튼을 누른 채 선을 그리세요. Esc를 누르면 취소됩니다."
   },
+  "tipDrawAlt": {
+    "message": "$1 키와 마우스 오른쪽 버튼을 누른 채 선을 그리세요. Esc를 누르면 취소됩니다."
+  },
   "tipMenu": {
     "message": "원래의 오른쪽 클릭 메뉴를 열려면 오른쪽 버튼을 빠르게 두 번 클릭하세요."
   },
   "tipRefresh": {
     "message": "방금 설치했다면 이미 열려 있던 페이지를 새로고침하세요."
+  },
+  "requireAlt": {
+    "message": "$1 키를 누를 때만 제스처 사용"
+  },
+  "requireAltHint": {
+    "message": "켜면 오른쪽 클릭 한 번으로 원래 메뉴가 열립니다."
   },
   "gesturesTitle": {
     "message": "제스처"

@@ -29,6 +29,7 @@ section {
   background: var(--card);
 }
 .hint { margin-bottom: 8px; }
+.row .hint { display: block; margin: 0; }
 .row {
   display: flex;
   align-items: center;

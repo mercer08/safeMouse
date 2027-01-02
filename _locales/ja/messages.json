@@ -8,11 +8,20 @@
   "tipDraw": {
     "message": "右ボタンを押したまま線を描きます。Esc で取り消せます。"
   },
+  "tipDrawAlt": {
+    "message": "$1 と右ボタンを押したまま線を描きます。Esc で取り消せます。"
+  },
   "tipMenu": {
     "message": "通常の右クリックメニューを開くには、右ボタンを素早く 2 回クリックします。"
   },
   "tipRefresh": {
     "message": "インストール直後は、すでに開いているページを再読み込みしてください。"
+  },
+  "requireAlt": {
+    "message": "$1 を押している間だけジェスチャーを使う"
+  },
+  "requireAltHint": {
+    "message": "オンにすると、右クリック 1 回で通常のメニューが開きます。"
   },
   "gesturesTitle": {
     "message": "ジェスチャー"

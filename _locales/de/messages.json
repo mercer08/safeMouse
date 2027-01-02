@@ -8,11 +8,20 @@
   "tipDraw": {
     "message": "Rechte Maustaste gedrückt halten und zeichnen. Mit Esc abbrechen."
   },
+  "tipDrawAlt": {
+    "message": "$1 und die rechte Maustaste gedrückt halten und zeichnen. Mit Esc abbrechen."
+  },
   "tipMenu": {
     "message": "Für das normale Kontextmenü zweimal schnell rechtsklicken."
   },
   "tipRefresh": {
     "message": "Gerade installiert? Lade bereits geöffnete Seiten neu."
+  },
+  "requireAlt": {
+    "message": "Nur bei gedrückter $1-Taste zeichnen"
+  },
+  "requireAltHint": {
+    "message": "Ein einzelner Rechtsklick öffnet dann das normale Menü."
   },
   "gesturesTitle": {
     "message": "Gesten"

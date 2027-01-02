@@ -8,11 +8,20 @@
   "tipDraw": {
     "message": "Hold the right mouse button and draw. Press Esc to cancel."
   },
+  "tipDrawAlt": {
+    "message": "Hold $1 and the right mouse button, then draw. Press Esc to cancel."
+  },
   "tipMenu": {
     "message": "To open the normal right-click menu, right-click twice quickly."
   },
   "tipRefresh": {
     "message": "Just installed? Refresh pages that were already open."
+  },
+  "requireAlt": {
+    "message": "Only draw while holding $1"
+  },
+  "requireAltHint": {
+    "message": "A single right-click then opens the normal menu."
   },
   "gesturesTitle": {
     "message": "Gestures"
